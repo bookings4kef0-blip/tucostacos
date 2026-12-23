@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuco's Tacos | Street Tacos Near USC, Los Angeles</title>
+<meta name="description" content="Tuco's Tacos is a Los Angeles taco truck at 3300 S Hoover St near USC. Al pastor off the trompo, carne asada, birria with consomé, burritos, quesadillas and aguas frescas.">
+<meta property="og:title" content="Tuco's Tacos | Street Tacos Near USC">
+<meta property="og:description" content="Al pastor, asada, birria and more. 3300 S Hoover St, Los Angeles. (213) 564-0193.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Restaurant","name":"Tuco's Tacos","servesCuisine":"Mexican","priceRange":"$","telephone":"+1-213-564-0193",
+"address":{"@type":"PostalAddress","streetAddress":"3300 S Hoover St","addressLocality":"Los Angeles","addressRegion":"CA","postalCode":"90007","addressCountry":"US"},
+"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday"],"opens":"11:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"02:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"11:00","closes":"21:00"}]}
+</script>
+<style>
+:root{--ink:#0d0a08;--ink2:#17120e;--card:#1e1813;--line:#3a2e24;--cream:#fff4e2;--muted:#c9b8a2;--sun:#ffb81c;--chile:#e6392b;--lime:#7bc043;--rosa:#ff5fa2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+html,body{overflow-x:hidden}
+body{background:var(--ink);color:var(--cream);font:16px/1.55 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.display{font-family:Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:.95}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-weight:800;text-transform:uppercase;letter-spacing:.04em;font-size:.92rem;padding:.95em 1.5em;border-radius:999px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-sun{background:var(--sun);color:var(--ink)}
+.btn-ghost{border:2px solid var(--cream);color:var(--cream)}
+.btn-ghost:hover{background:var(--cream);color:var(--ink)}
+/* top strip */
+.strip{background:var(--chile);color:#fff;text-align:center;font-weight:800;font-size:.82rem;letter-spacing:.06em;text-transform:uppercase;padding:.55em 1em}
+.strip b{background:var(--ink);padding:.15em .55em;border-radius:4px;margin-right:.5em}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(13,10,8,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:.55rem;font-family:Anton,sans-serif;font-size:1.65rem;letter-spacing:.02em}
+.logo .mark{width:40px;height:40px;border-radius:50%;background:var(--sun);display:grid;place-items:center;font-size:1.35rem;box-shadow:0 0 0 3px var(--chile)}
+.logo span{color:var(--sun)}
+.links{display:flex;gap:1.6rem;font-weight:700;font-size:.85rem;text-transform:uppercase;letter-spacing:.06em}
+.links a{opacity:.85}.links a:hover{opacity:1;color:var(--sun)}
+.nav .btn{padding:.7em 1.15em;font-size:.8rem}
+.burger{display:none;background:none;border:0;color:var(--cream);font-size:1.6rem;cursor:pointer}
+/* papel picado */
+.picado{height:34px;background:
+ linear-gradient(180deg,transparent 0 3px,var(--ink) 3px) ,
+ repeating-linear-gradient(90deg,var(--chile) 0 70px,var(--sun) 70px 140px,var(--lime) 140px 210px,var(--rosa) 210px 280px);
+ -webkit-mask:radial-gradient(circle at 35px 34px,transparent 16px,#000 17px) 0 0/70px 34px;mask:radial-gradient(circle at 35px 34px,transparent 16px,#000 17px) 0 0/70px 34px;opacity:.9}
+/* hero */
+.hero{position:relative;min-height:min(calc(100vh - 140px),760px);display:grid;align-items:center;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.1) brightness(.55)}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,10,8,.92) 0%,rgba(13,10,8,.55) 55%,rgba(13,10,8,.1) 100%)}
+.hero .wrap{position:relative;z-index:2;padding:4rem 0}
+.kicker{display:inline-block;background:var(--sun);color:var(--ink);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.78rem;padding:.4em .8em;border-radius:4px;transform:rotate(-2deg)}
+.hero h1{font-size:clamp(3.4rem,9vw,7.6rem);margin:1.1rem 0 1.2rem;max-width:11ch}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:34rem;margin-bottom:2rem}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem}
+.facts{display:flex;flex-wrap:wrap;gap:1.8rem;margin-top:2.6rem;font-weight:700}
+.facts div{display:flex;flex-direction:column;font-size:.8rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.facts strong{font-family:Anton,sans-serif;font-size:1.7rem;color:var(--cream);letter-spacing:.02em}
+.open-pill{display:inline-flex;align-items:center;gap:.5em;font-weight:700;font-size:.85rem;margin-bottom:1rem}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(123,192,67,.25)}
+.dot.closed{background:var(--chile);box-shadow:0 0 0 4px rgba(230,57,43,.25)}
+/* marquee */
+.marquee{background:var(--sun);color:var(--ink);overflow:hidden;white-space:nowrap;border-block:3px solid var(--ink)}
+.marquee div{display:inline-block;padding:.85rem 0;animation:mq 38s linear infinite;font-family:Anton,sans-serif;font-size:1.5rem;letter-spacing:.03em}
+.marquee span{margin:0 1.1rem}.marquee i{font-style:normal;color:var(--chile)}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:6rem 0}
+.sec-head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.sec-head h2{font-size:clamp(2.6rem,6vw,4.6rem)}
+.sec-head h2 em{font-style:normal;color:var(--sun)}
+.sec-head p{color:var(--muted);max-width:30rem}
+.eyebrow{color:var(--chile);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;margin-bottom:.6rem}
+/* favorites */
+.favs{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.fav{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/5;background:var(--card)}
+.fav img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.fav:hover img{transform:scale(1.05)}
+.fav .cap{position:absolute;inset:auto 0 0 0;padding:1.4rem;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.fav h3{font-family:Anton,sans-serif;font-size:2rem;text-transform:uppercase;line-height:1}
+.fav p{color:var(--muted);font-size:.9rem;margin-top:.35rem}
+.tag{position:absolute;top:1rem;left:1rem;background:var(--chile);color:#fff;font-weight:800;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;padding:.35em .7em;border-radius:4px}
+/* menu */
+#menu{background:var(--ink2);border-block:1px solid var(--line)}
+.tabs{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:2rem}
+.tab{background:transparent;border:2px solid var(--line);color:var(--cream);font:800 .82rem Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:.7em 1.2em;border-radius:999px;cursor:pointer}
+.tab.on,.tab:hover{background:var(--sun);border-color:var(--sun);color:var(--ink)}
+.panel{display:none}.panel.on{display:grid;grid-template-columns:1fr 1fr;gap:1rem 3rem}
+.item{display:grid;grid-template-columns:92px 1fr auto;gap:1rem;align-items:center;padding:1rem 0;border-bottom:1px dashed var(--line)}
+.item img{width:92px;height:92px;border-radius:12px;object-fit:cover}
+.item .noimg{width:92px;height:92px;border-radius:12px;background:var(--card);display:grid;place-items:center;font-size:2rem}
+.item h4{font-size:1.05rem;font-weight:800;text-transform:uppercase;letter-spacing:.02em}
+.item p{color:var(--muted);font-size:.88rem;margin-top:.15rem}
+.price{font-family:Anton,sans-serif;font-size:1.4rem;color:var(--sun)}
+.badge{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:.15em .5em;border-radius:4px;margin-left:.4rem;vertical-align:middle}
+.b-hot{background:var(--chile);color:#fff}.b-fav{background:var(--sun);color:var(--ink)}.b-veg{background:var(--lime);color:var(--ink)}
+.meats{margin-top:2.4rem;padding:1.6rem;border:2px dashed var(--sun);border-radius:16px;display:flex;flex-wrap:wrap;gap:.5rem 1.4rem;align-items:center}
+.meats strong{font-family:Anton,sans-serif;font-size:1.4rem;text-transform:uppercase;color:var(--sun);margin-right:.6rem}
+.meats span{font-weight:700}
+.note{color:var(--muted);font-size:.82rem;margin-top:1rem}
+/* split */
+.split{display:grid;grid-template-columns:1.05fr 1fr;gap:4rem;align-items:center}
+.split .pic{border-radius:22px;overflow:hidden;aspect-ratio:5/4;position:relative}
+.split .pic img{width:100%;height:100%;object-fit:cover}
+.stamp{position:absolute;right:-12px;bottom:-12px;width:150px;height:150px;border-radius:50%;background:var(--chile);display:grid;place-items:center;text-align:center;font-family:Anton,sans-serif;font-size:1.15rem;line-height:1.05;text-transform:uppercase;transform:rotate(-12deg);border:4px solid var(--ink)}
+.split h2{font-size:clamp(2.4rem,5vw,4rem);margin-bottom:1.2rem}
+.split h2 em{font-style:normal;color:var(--sun)}
+.split p{color:var(--muted);margin-bottom:1rem}
+.ticks{list-style:none;margin:1.4rem 0 2rem;display:grid;gap:.6rem}
+.ticks li{display:flex;gap:.7rem;font-weight:600}.ticks li::before{content:"✦";color:var(--sun)}
+/* specials */
+.specials{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.sp{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.6rem}
+.sp .day{font-family:Anton,sans-serif;font-size:1.8rem;text-transform:uppercase;color:var(--sun)}
+.sp h4{font-weight:800;margin:.4rem 0 .3rem}.sp p{color:var(--muted);font-size:.9rem}
+/* find */
+#find{background:var(--ink2);border-block:1px solid var(--line)}
+.find{display:grid;grid-template-columns:1fr 1.25fr;gap:2.5rem;align-items:stretch}
+.info{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:2.2rem;display:flex;flex-direction:column;gap:1.4rem}
+.info h3{font-family:Anton,sans-serif;font-size:2.2rem;text-transform:uppercase;line-height:1}
+.row{display:flex;gap:.9rem}.row .ic{font-size:1.3rem}
+.row small{display:block;color:var(--muted);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.hours{width:100%;border-collapse:collapse;font-size:.95rem}
+.hours td{padding:.45rem 0;border-bottom:1px solid var(--line)}.hours td:last-child{text-align:right;font-weight:700}
+.hours tr.today td{color:var(--sun)}
+.map{border-radius:22px;overflow:hidden;min-height:440px;border:1px solid var(--line)}
+.map iframe{width:100%;height:100%;min-height:440px;border:0;filter:grayscale(.2) contrast(1.05)}
+/* catering */
+.cater{position:relative;border-radius:26px;overflow:hidden}
+.cater img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.42)}
+.cater .in{position:relative;padding:4.5rem 3rem;display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+.cater h2{font-size:clamp(2.4rem,5vw,4.2rem)}.cater h2 em{font-style:normal;color:var(--sun)}
+.cater p{color:#e8dccb;margin:1rem 0}
+form{background:rgba(13,10,8,.82);border:1px solid var(--line);border-radius:18px;padding:1.6rem;display:grid;gap:.8rem}
+form .two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+input,select,textarea{width:100%;background:var(--ink);border:1px solid var(--line);border-radius:10px;padding:.85em 1em;color:var(--cream);font:inherit;font-size:.95rem}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--sun);border-color:transparent}
+form .btn{justify-content:center;border:0;cursor:pointer;font-family:inherit}
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:.8rem}
+.gal a{border-radius:14px;overflow:hidden}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.gal a:hover img{transform:scale(1.06)}
+.gal .tall{grid-row:span 2}.gal .wide{grid-column:span 2}
+/* footer */
+footer{border-top:1px solid var(--line);padding:4rem 0 2rem;background:#080605}
+.foot{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.foot h5{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:var(--sun);margin-bottom:.9rem}
+.foot p,.foot a{color:var(--muted);font-size:.92rem;display:block;margin-bottom:.35rem}.foot a:hover{color:var(--cream)}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:3rem;padding-top:1.5rem;border-top:1px solid var(--line);color:#7d6e5f;font-size:.8rem}
+.fab{position:fixed;right:16px;bottom:16px;z-index:60;display:none}
+@media (max-width:960px){
+ .links{display:none}.burger{display:block}
+ .links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--ink);padding:1.4rem 4vw;border-bottom:1px solid var(--line)}
+ .nav>.btn{display:none}
+ .favs,.specials{grid-template-columns:1fr 1fr}
+ .panel.on,.split,.find,.cater .in,.foot{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+ .cater .in{padding:3rem 1.4rem}
+ .fab{display:inline-flex}
+ section{padding:4.5rem 0}
+}
+@media (max-width:560px){.favs,.specials{grid-template-columns:1fr}.fav{aspect-ratio:4/3}.item{grid-template-columns:72px 1fr auto}.item img,.item .noimg{width:72px;height:72px}form .two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="strip"><b>New</b> Birria Sundays: quesabirria + consomé combo $15 &middot; Show your USC ID for 10% off Mon to Thu</div>
+
+<header>
+ <div class="wrap nav">
+  <a href="#" class="logo"><div class="mark">🌮</div>TUCO'S <span>TACOS</span></a>
+  <nav class="links" id="links">
+   <a href="#menu">Menu</a><a href="#about">Our Story</a><a href="#specials">Specials</a><a href="#find">Find Us</a><a href="#catering">Catering</a><a href="#gallery">Gallery</a>
+  </nav>
+  <a class="btn btn-sun" href="tel:+12135640193">📞 Call to Order</a>
+  <button class="burger" aria-label="Menu" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
+ </div>
+</header>
+<div class="picado"></div>
+
+<section class="hero" style="padding:0">
+ <img class="bg" src="img/hero.jpg" alt="Carne asada street tacos with lime">
+ <div class="wrap">
+  <div class="open-pill"><span class="dot" id="dot"></span><span id="openText">Open today</span></div>
+  <span class="kicker">3300 S Hoover St &middot; Near USC</span>
+  <h1 class="display">Real street tacos. <em>Right off Hoover.</em></h1>
+  <p>Al pastor carved off the trompo, carne asada straight from the grill, birria with a cup of consomé and handmade salsas. Fast, cheap and open late for the Trojans.</p>
+  <div class="ctas">
+   <a class="btn btn-sun" href="#menu">View Menu</a>
+   <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=3300+S+Hoover+St,+Los+Angeles,+CA+90007" target="_blank" rel="noopener">Get Directions</a>
+  </div>
+  <div class="facts">
+   <div><strong>$2.75</strong>Street tacos</div>
+   <div><strong>2 AM</strong>Fri &amp; Sat</div>
+   <div><strong>5 min</strong>Walk from campus</div>
+  </div>
+ </div>
+</section>
+
+<div class="marquee"><div>
+ <span>Al Pastor</span><i>✦</i><span>Carne Asada</span><i>✦</i><span>Birria</span><i>✦</i><span>Pollo Asado</span><i>✦</i><span>Carnitas</span><i>✦</i><span>Burritos</span><i>✦</i><span>Quesadillas</span><i>✦</i><span>Tortas</span><i>✦</i><span>Nachos</span><i>✦</i><span>Elote</span><i>✦</i><span>Aguas Frescas</span><i>✦</i>
+ <span>Al Pastor</span><i>✦</i><span>Carne Asada</span><i>✦</i><span>Birria</span><i>✦</i><span>Pollo Asado</span><i>✦</i><span>Carnitas</span><i>✦</i><span>Burritos</span><i>✦</i><span>Quesadillas</span><i>✦</i><span>Tortas</span><i>✦</i><span>Nachos</span><i>✦</i><span>Elote</span><i>✦</i><span>Aguas Frescas</span><i>✦</i>
+</div></div>
+
+<section>
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow">Fan favorites</div><h2 class="display">What everybody <em>orders</em></h2></div>
+   <p>Three things we sell out of almost every night. Get there early or get them late, but get them.</p>
+  </div>
+  <div class="favs">
+   <div class="fav"><span class="tag">#1 Seller</span><img src="img/pastor.jpg" alt="Tacos al pastor" loading="lazy"><div class="cap"><h3>Tacos al Pastor</h3><p>Marinated pork off the trompo, pineapple, onion, cilantro. $2.75</p></div></div>
+   <div class="fav"><span class="tag">Weekend</span><img src="img/birria.jpg" alt="Birria taco dipped in consomé" loading="lazy"><div class="cap"><h3>Quesabirria</h3><p>Crispy cheesy birria tacos with a cup of consomé for dipping. 3 for $14</p></div></div>
+   <div class="fav"><span class="tag">Late night</span><img src="img/burrito.jpg" alt="Carne asada burrito" loading="lazy"><div class="cap"><h3>The Hoover Burrito</h3><p>Asada, rice, beans, guac, pico and crema in a 14" flour tortilla. $13</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section id="menu">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow">Menu</div><h2 class="display">The <em>menu</em></h2></div>
+   <p>Corn tortillas pressed fresh, salsas made every morning. Every taco comes with onion, cilantro and lime. Radishes, grilled onions and jalapeños at the salsa bar.</p>
+  </div>
+  <div class="tabs" role="tablist">
+   <button class="tab on" data-p="tacos">Tacos</button><button class="tab" data-p="plates">Burritos &amp; More</button><button class="tab" data-p="birria">Birria</button><button class="tab" data-p="sides">Sides</button><button class="tab" data-p="drinks">Drinks</button>
+  </div>
+
+  <div class="panel on" id="p-tacos">
+   <div class="item"><img src="img/pastor.jpg" alt="" loading="lazy"><div><h4>Al Pastor<span class="badge b-fav">Fav</span></h4><p>Adobo pork shaved off the trompo, pineapple</p></div><div class="price">$2.75</div></div>
+   <div class="item"><img src="img/asada.jpg" alt="" loading="lazy"><div><h4>Carne Asada</h4><p>Grilled marinated steak, chopped to order</p></div><div class="price">$3.00</div></div>
+   <div class="item"><img src="img/g6.jpg" alt="" loading="lazy"><div><h4>Pollo Asado</h4><p>Citrus and achiote grilled chicken</p></div><div class="price">$2.75</div></div>
+   <div class="item"><img src="img/g4.jpg" alt="" loading="lazy"><div><h4>Carnitas</h4><p>Slow-cooked pork, crispy edges</p></div><div class="price">$2.75</div></div>
+   <div class="item"><img src="img/g2.jpg" alt="" loading="lazy"><div><h4>Chorizo</h4><p>House chorizo griddled with onion</p></div><div class="price">$2.75</div></div>
+   <div class="item"><img src="img/g1.jpg" alt="" loading="lazy"><div><h4>Lengua</h4><p>Tender braised beef tongue</p></div><div class="price">$3.50</div></div>
+   <div class="item"><img src="img/g3.jpg" alt="" loading="lazy"><div><h4>Tripa<span class="badge b-hot">Crispy</span></h4><p>Beef tripe, cooked soft or extra crispy</p></div><div class="price">$3.50</div></div>
+   <div class="item"><img src="img/g5.jpg" alt="" loading="lazy"><div><h4>Veggie<span class="badge b-veg">Veg</span></h4><p>Grilled peppers, onion, mushrooms, beans, queso fresco</p></div><div class="price">$2.75</div></div>
+   <div class="item"><div class="noimg">🔥</div><div><h4>Taco Plate</h4><p>Any 3 tacos with rice and beans</p></div><div class="price">$11.50</div></div>
+  </div>
+
+  <div class="panel" id="p-plates">
+   <div class="item"><img src="img/burrito.jpg" alt="" loading="lazy"><div><h4>The Hoover Burrito<span class="badge b-fav">Fav</span></h4><p>Choice of meat, rice, beans, guac, pico, crema</p></div><div class="price">$13.00</div></div>
+   <div class="item"><div class="noimg">🌯</div><div><h4>Regular Burrito</h4><p>Meat, rice, beans, onion, cilantro, salsa</p></div><div class="price">$11.00</div></div>
+   <div class="item"><img src="img/quesadilla.jpg" alt="" loading="lazy"><div><h4>Quesadilla</h4><p>Flour tortilla, melted Oaxaca cheese, choice of meat</p></div><div class="price">$11.00</div></div>
+   <div class="item"><div class="noimg">🫓</div><div><h4>Mulitas (2)</h4><p>Two corn tortillas, cheese and meat, griddled like a sandwich</p></div><div class="price">$9.50</div></div>
+   <div class="item"><img src="img/torta.jpg" alt="" loading="lazy"><div><h4>Torta</h4><p>Toasted bolillo, meat, beans, avocado, lettuce, tomato, jalapeño</p></div><div class="price">$12.00</div></div>
+   <div class="item"><img src="img/nachos.jpg" alt="" loading="lazy"><div><h4>Loaded Nachos</h4><p>Chips, cheese, beans, meat, guac, crema, pico</p></div><div class="price">$12.50</div></div>
+   <div class="item"><div class="noimg">🥗</div><div><h4>Burrito Bowl</h4><p>Everything in the Hoover Burrito, no tortilla</p></div><div class="price">$12.50</div></div>
+   <div class="item"><div class="noimg">🍟</div><div><h4>Asada Fries</h4><p>Fries, carne asada, cheese, guac, crema, pico</p></div><div class="price">$13.00</div></div>
+  </div>
+
+  <div class="panel" id="p-birria">
+   <div class="item"><img src="img/birria.jpg" alt="" loading="lazy"><div><h4>Quesabirria (3)<span class="badge b-fav">Fav</span></h4><p>Crispy birria tacos with cheese and a cup of consomé</p></div><div class="price">$14.00</div></div>
+   <div class="item"><img src="img/quesabirria.jpg" alt="" loading="lazy"><div><h4>Birria Taco</h4><p>Single corn tortilla dipped and griddled, onion, cilantro</p></div><div class="price">$3.75</div></div>
+   <div class="item"><img src="img/consome.jpg" alt="" loading="lazy"><div><h4>Consomé</h4><p>Rich birria broth, onion and cilantro. 12 oz</p></div><div class="price">$5.00</div></div>
+   <div class="item"><div class="noimg">🍜</div><div><h4>Birria Ramen</h4><p>Ramen noodles in consomé with shredded birria</p></div><div class="price">$13.00</div></div>
+   <div class="item"><div class="noimg">🌯</div><div><h4>Birria Burrito</h4><p>Birria, rice, beans, cheese, dipped and griddled</p></div><div class="price">$14.00</div></div>
+   <div class="item"><div class="noimg">🧀</div><div><h4>Birria Quesadilla</h4><p>Flour tortilla, birria, Oaxaca cheese, consomé on the side</p></div><div class="price">$13.50</div></div>
+  </div>
+
+  <div class="panel" id="p-sides">
+   <div class="item"><img src="img/elote.jpg" alt="" loading="lazy"><div><h4>Elote</h4><p>Grilled corn, mayo, cotija, chile, lime</p></div><div class="price">$5.00</div></div>
+   <div class="item"><div class="noimg">🌽</div><div><h4>Esquites Cup</h4><p>Elote off the cob in a cup</p></div><div class="price">$5.50</div></div>
+   <div class="item"><img src="img/salsas.jpg" alt="" loading="lazy"><div><h4>Chips &amp; Salsa</h4><p>Fresh fried chips, salsa roja and verde</p></div><div class="price">$3.50</div></div>
+   <div class="item"><div class="noimg">🥑</div><div><h4>Chips &amp; Guac</h4><p>Guacamole made to order</p></div><div class="price">$6.50</div></div>
+   <div class="item"><div class="noimg">🍚</div><div><h4>Rice &amp; Beans</h4><p>Mexican rice and refried pinto beans</p></div><div class="price">$4.00</div></div>
+   <div class="item"><div class="noimg">🌶️</div><div><h4>Grilled Jalapeños &amp; Onions</h4><p>Off the plancha</p></div><div class="price">$2.00</div></div>
+  </div>
+
+  <div class="panel" id="p-drinks">
+   <div class="item"><img src="img/horchata.jpg" alt="" loading="lazy"><div><h4>Horchata</h4><p>Rice, cinnamon, vanilla. 24 oz</p></div><div class="price">$4.50</div></div>
+   <div class="item"><img src="img/limonada.jpg" alt="" loading="lazy"><div><h4>Limonada</h4><p>Fresh-squeezed lime, a little mint. 24 oz</p></div><div class="price">$4.50</div></div>
+   <div class="item"><div class="noimg">🍉</div><div><h4>Jamaica / Sandía</h4><p>Hibiscus or watermelon agua fresca. 24 oz</p></div><div class="price">$4.50</div></div>
+   <div class="item"><img src="img/sodas.jpg" alt="" loading="lazy"><div><h4>Mexican Sodas</h4><p>Glass-bottle cola, Jarritos flavors, Sangría Señorial</p></div><div class="price">$3.50</div></div>
+   <div class="item"><div class="noimg">💧</div><div><h4>Bottled Water</h4><p>Cold</p></div><div class="price">$1.50</div></div>
+  </div>
+
+  <div class="meats"><strong>Meats</strong><span>Al Pastor</span><span>Carne Asada</span><span>Pollo Asado</span><span>Carnitas</span><span>Chorizo</span><span>Birria</span><span>Lengua +$0.75</span><span>Tripa +$0.75</span><span>Veggie</span></div>
+  <p class="note">Prices include tax. Cash, cards, Apple Pay and Google Pay accepted. Please tell us about any allergies before you order.</p>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap split">
+  <div class="pic"><img src="img/grill.jpg" alt="Carne asada on the grill" loading="lazy"><div class="stamp">Hecho<br>en LA</div></div>
+  <div>
+   <div class="eyebrow">Our story</div>
+   <h2 class="display">From one grill on <em>Hoover Street</em></h2>
+   <p>Tuco's Tacos started the way the best LA taco spots do: a truck, a trompo and a line of hungry people at the curb. We park at 3300 S Hoover St, a few minutes' walk from USC, and cook everything to order on the plancha in front of you.</p>
+   <p>The al pastor is marinated overnight in our own adobo and stacked on the trompo every afternoon. The asada goes straight onto a hot grill. The salsas, roja, verde, avocado and the one we warn you about, are blended fresh every day.</p>
+   <ul class="ticks"><li>Tortillas pressed fresh all night</li><li>Salsas made in-house every morning</li><li>Open until 2 AM on Fridays and Saturdays</li><li>Made in Los Angeles</li></ul>
+   <a class="btn btn-sun" href="#find">Come find us</a>
+  </div>
+ </div>
+</section>
+
+<section id="specials" style="padding-top:0">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow">Weekly specials</div><h2 class="display">Every day <em>tastes different</em></h2></div>
+  </div>
+  <div class="specials">
+   <div class="sp"><div class="day">Mon</div><h4>Student Night</h4><p>10% off with a USC ID, Monday to Thursday.</p></div>
+   <div class="sp"><div class="day">Tue</div><h4>Taco Tuesday</h4><p>Al pastor and pollo tacos $2.00 all day.</p></div>
+   <div class="sp"><div class="day">Fri</div><h4>Late Night</h4><p>Open till 2 AM. Asada fries and burritos until close.</p></div>
+   <div class="sp"><div class="day">Sun</div><h4>Birria Sunday</h4><p>Quesabirria plus a large consomé for $15.</p></div>
+  </div>
+ </div>
+</section>
+
+<section id="find">
+ <div class="wrap">
+  <div class="sec-head">
+   <div><div class="eyebrow">Find the truck</div><h2 class="display">Where <em>we park</em></h2></div>
+   <p>Look for the line. We're on Hoover Street, a short walk from the USC campus.</p>
+  </div>
+  <div class="find">
+   <div class="info">
+    <h3>Tuco's Tacos</h3>
+    <div class="row"><div class="ic">📍</div><div><small>Address</small><a href="https://www.google.com/maps/search/?api=1&query=3300+S+Hoover+St,+Los+Angeles,+CA+90007" target="_blank" rel="noopener">3300 S Hoover St<br>Los Angeles, CA 90007</a></div></div>
+    <div class="row"><div class="ic">📞</div><div><small>Phone / Orders</small><a href="tel:+12135640193">(213) 564-0193</a></div></div>
+    <div class="row"><div class="ic">🕒</div><div style="flex:1"><small>Hours</small>
+     <table class="hours" id="hours">
+      <tr data-d="1"><td>Monday</td><td>11 AM to 11 PM</td></tr>
+      <tr data-d="2"><td>Tuesday</td><td>11 AM to 11 PM</td></tr>
+      <tr data-d="3"><td>Wednesday</td><td>11 AM to 11 PM</td></tr>
+      <tr data-d="4"><td>Thursday</td><td>11 AM to 11 PM</td></tr>
+      <tr data-d="5"><td>Friday</td><td>11 AM to 2 AM</td></tr>
+      <tr data-d="6"><td>Saturday</td><td>11 AM to 2 AM</td></tr>
+      <tr data-d="0"><td>Sunday</td><td>11 AM to 9 PM</td></tr>
+     </table></div></div>
+    <a class="btn btn-sun" href="https://www.google.com/maps/dir/?api=1&destination=3300+S+Hoover+St,+Los+Angeles,+CA+90007" target="_blank" rel="noopener" style="align-self:flex-start">Get Directions</a>
+   </div>
+   <div class="map"><iframe title="Map to Tuco's Tacos" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=3300%20S%20Hoover%20St%2C%20Los%20Angeles%2C%20CA%2090007&z=16&output=embed"></iframe></div>
+  </div>
+ </div>
+</section>
+
+<section id="catering">
+ <div class="wrap">
+  <div class="cater">
+   <img src="img/truck.jpg" alt="" loading="lazy">
+   <div class="in">
+    <div>
+     <div class="eyebrow" style="color:var(--sun)">Catering &amp; events</div>
+     <h2 class="display">Bring the truck <em>to your party</em></h2>
+     <p>Birthdays, weddings, game days, club events, office lunches and graduation parties. We bring the truck or a full taco cart with a taquero, tortillas made on site and all the salsas.</p>
+     <ul class="ticks"><li>Taco cart packages from 30 to 300 guests</li><li>Al pastor trompo carved live</li><li>USC student orgs welcome</li></ul>
+    </div>
+    <form onsubmit="return sendCater(event)">
+     <div class="two"><input required name="name" placeholder="Your name"><input required name="phone" placeholder="Phone"></div>
+     <div class="two"><input required type="date" name="date"><input required type="number" min="10" name="guests" placeholder="Guests"></div>
+     <select name="type"><option>Birthday</option><option>Wedding</option><option>Graduation</option><option>Corporate / office</option><option>Student org / campus event</option><option>Other</option></select>
+     <textarea name="msg" rows="3" placeholder="Location and anything we should know"></textarea>
+     <button class="btn btn-sun" type="submit">Request a quote</button>
+     <small style="color:var(--muted)">Or call <a href="tel:+12135640193" style="color:var(--sun)">(213) 564-0193</a></small>
+    </form>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="gallery" style="padding-top:0">
+ <div class="wrap">
+  <div class="sec-head"><div><div class="eyebrow">Gallery</div><h2 class="display">Hungry <em>yet?</em></h2></div></div>
+  <div class="gal">
+   <a class="tall"><img src="img/g1.jpg" alt="Tacos in hand" loading="lazy"></a>
+   <a class="wide"><img src="img/neon.jpg" alt="Neon taco sign at night" loading="lazy"></a>
+   <a><img src="img/g2.jpg" alt="Tacos to go" loading="lazy"></a>
+   <a><img src="img/elote_street.jpg" alt="Elote on a Los Angeles street" loading="lazy"></a>
+   <a class="tall"><img src="img/g3.jpg" alt="Tacos with salsas" loading="lazy"></a>
+   <a><img src="img/horchata.jpg" alt="Horchata" loading="lazy"></a>
+   <a class="wide"><img src="img/salsas.jpg" alt="Salsa bar" loading="lazy"></a>
+   <a><img src="img/consome.jpg" alt="Birria consomé" loading="lazy"></a>
+   <a><img src="img/g5.jpg" alt="Tacos" loading="lazy"></a>
+  </div>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   <div><a href="#" class="logo" style="margin-bottom:1rem"><div class="mark">🌮</div>TUCO'S <span>TACOS</span></a><p>Real Los Angeles street tacos on Hoover Street, near USC.</p></div>
+   <div><h5>Visit</h5><p>3300 S Hoover St</p><p>Los Angeles, CA 90007</p><a href="https://www.google.com/maps/dir/?api=1&destination=3300+S+Hoover+St,+Los+Angeles,+CA+90007" target="_blank" rel="noopener">Directions →</a></div>
+   <div><h5>Contact</h5><a href="tel:+12135640193">(213) 564-0193</a><a href="#catering">Catering</a></div>
+   <div><h5>Hours</h5><p>Mon to Thu 11 AM to 11 PM</p><p>Fri &amp; Sat 11 AM to 2 AM</p><p>Sun 11 AM to 9 PM</p></div>
+  </div>
+  <div class="legal"><span>© <span id="yr"></span> Tuco's Tacos LLC. All rights reserved.</span><span>Food photography via Unsplash.</span></div>
+ </div>
+</footer>
+
+<a class="btn btn-sun fab" href="tel:+12135640193">📞 Order</a>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('on',p.id==='p-'+t.dataset.p));});
+document.querySelectorAll('.links a').forEach(a=>a.onclick=()=>document.getElementById('links').classList.remove('open'));
+// open/closed in Los Angeles time
+(function(){const H={0:[11,21],1:[11,23],2:[11,23],3:[11,23],4:[11,23],5:[11,26],6:[11,26]};
+ const la=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Los_Angeles'}));let d=la.getDay(),h=la.getHours()+la.getMinutes()/60;
+ const prev=(d+6)%7;let open=false;
+ if(h>=H[d][0]&&h<Math.min(H[d][1],24))open=true; else if(H[prev][1]>24&&h<H[prev][1]-24)open=true;
+ const row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+ document.getElementById('openText').textContent=open?'Open now':'Closed now · opens 11 AM';
+ document.getElementById('dot').classList.toggle('closed',!open);})();
+function sendCater(e){e.preventDefault();const f=new FormData(e.target);
+ const body=`Catering request%0A%0AName: ${f.get('name')}%0APhone: ${f.get('phone')}%0ADate: ${f.get('date')}%0AGuests: ${f.get('guests')}%0AEvent: ${f.get('type')}%0A%0A${encodeURIComponent(f.get('msg')||'')}`;
+ location.href='sms:+12135640193?&body='+body;return false;}
+</script>
+</body>
+</html>
